@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darin Mario | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- Animated network background container -->
+  <div id="vanta-bg"></div>
+
+  <nav class="navbar">
+    <div class="logo">Darin</div>
+    <ul>
+      <li><a href="#" onclick="navigate('home')">Home</a></li>
+      <li><a href="#" onclick="navigate('about')">About</a></li>
+      <li><a href="#" onclick="navigate('projects')">Projects</a></li>
+      <li><a href="#" onclick="navigate('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="page">
+    <div class="hero">
+      <img src="images/cr7.jpg" class="profile-img" alt="Profile Photo" />
+      <h1>Hello, I'm <span class="accent">Darin Mario</span></h1>
+      <p class="subtitle">Full-Stack Developer | Creative Technologist | Web Developer | UI/UX Designer</p>
+      <div class="tech-typing"></div>
+    </div>
+    <div class="icon-links">
+      <button onclick="navigate('about')">About</button>
+      <button onclick="navigate('projects')">Projects</button>
+      <button onclick="navigate('contact')">Contact</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="page hidden">
+    <div class="about-content-box">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate Computer Science Engineer driven by curiosity and the desire to solve real-world problems through technology.
+        My journey in programming has instilled a strong foundation in software development, algorithms, and system design.
+      </p>
+      <p>
+        Web development captivates me because it combines creativity with logic — building intuitive user experiences that are both visually appealing and highly functional.
+        I enjoy working with modern technologies like JavaScript, React, and Node.js, and continuously expanding my skill set.
+      </p>
+      <p>
+        Beyond coding, I am dedicated to writing clean, maintainable code and collaborating effectively with teams to deliver high-quality projects.
+        I strongly believe in lifelong learning and embrace challenges that push me to grow.
+      </p>
+      <p>
+        When I’m not coding, I explore UI/UX design trends and contribute to open-source projects.
+        My goal is to become a versatile full-stack developer and contribute to impactful products that make a difference.
+      </p>
+      <div class="resume-box">
+        <h3>My Resume</h3>
+        <a href="resume.pdf" target="_blank" class="resume-link" data-available="false">View Resume</a>
+      </div>
+      <div class="certifications-box">
+        <h3>Certifications</h3>
+        <ul>
+          <li>Introduction to Web Development Certification</li>
+          <li>Completed Python Programming Course Certification</li>
+          <li>Git and Version Control Fundamentals Certification</li>
+          <li>JavaScript Basics Certification</li>
+        </ul>
+      </div>
+    </div>
+    <button class="back-btn" onclick="navigate('home')">&larr; Back</button>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="page hidden">
+    <h2>Projects</h2>
+    <div class="project-gallery">
+      <div class="project-card">
+        <img src="images/baby-monitor.jpg" alt="Chat App" class="project-image" />
+        <h3>BABY MONITOR</h3>
+        <p>Predicts life expectancy based on age and diet analysis, helping users understand how nutrition impacts longevity and encouraging healthier lifestyle choices for a longer, better life.</p>
+        <div class="project-actions">
+          <a href="#" target="_blank" class="action-btn demo-btn" data-available="false">Live Demo</a>
+          <a href="#" target="_blank" class="action-btn code-btn" data-available="false">View Code</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="images/calma.jpg" alt="Portfolio Website" class="project-image" />
+        <h3>CALMA</h3>
+        <p>An immersive fantasy RPG teaching coding through adventures in the magical kingdom of Arrayia, blending storytelling and programming challenges to make learning interactive and fun.</p>
+        <div class="project-actions">
+          <a href="#" target="_blank" class="action-btn demo-btn" data-available="false">Live Demo</a>
+          <a href="#" target="_blank" class="action-btn code-btn" data-available="false">View Code</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="images/death.png" alt="Portfolio Website" class="project-image" />
+        <h3>DEATH PREDICTOR</h3>
+        <p>Predicts life expectancy based on age and diet analysis, helping users understand how nutrition impacts longevity and encouraging healthier lifestyle choices for a longer, better life.</p>
+        <div class="project-actions">
+          <a href="https://darinmario2.github.io/death-prediction/" target="_blank" class="action-btn demo-btn">Live Demo</a>
+          <a href="https://github.com/darinmario2/death-prediction" target="_blank" class="action-btn code-btn">View Code</a>
+        </div>
+      </div>
+    </div>
+    <button class="back-btn" onclick="navigate('home')">&larr; Back</button>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="page hidden">
+    <h2>Contact</h2>
+    <p>You can reach me at:</p>
+    <div class="contact-icons">
+      <a href="mailto:darinmario02@gmail.com" target="_blank" aria-label="Email">
+        <i class='bx bx-envelope'></i>
+      </a>
+      <a href="https://www.linkedin.com/in/darin-mario-823538292?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn" title="LinkedIn">
+        <i class='bx bxl-linkedin-square'></i>
+      </a>
+      <a href="https://wa.me/9444408832" target="_blank" aria-label="WhatsApp">
+        <i class='bx bxl-whatsapp'></i>
+      </a>
+      <a href="https://instagram.com/_darinmario_" target="_blank" aria-label="Instagram">
+        <i class='bx bxl-instagram'></i>
+      </a>
+      <a href="https://github.com/darinmario2" target="_blank" aria-label="GitHub">
+        <i class='bx bxl-github'></i>
+      </a>
+    </div>
+    <button class="back-btn" onclick="navigate('home')">&larr; Back</button>
+  </section>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta/dist/vanta.net.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
